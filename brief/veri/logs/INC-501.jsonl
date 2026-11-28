@@ -1,0 +1,15 @@
+{"line_id": "INC-501-L001", "ts": "2026-12-01T02:09:41Z", "source": "bhs-vfd-t2-4", "level": "INFO", "message": "VFD-4 motor current 61% of rated, belt speed 1.8 m/s"}
+{"line_id": "INC-501-L002", "ts": "2026-12-01T02:11:02Z", "source": "bhs-vfd-t2-4", "level": "WARN", "message": "VFD-4 motor current 88% of rated, rising"}
+{"line_id": "INC-501-L003", "ts": "2026-12-01T02:12:30Z", "source": "bhs-plc-t2", "level": "WARN", "message": "PE-417 photo-eye blocked for 12s on line 4 (expected < 2s)"}
+{"line_id": "INC-501-L004", "ts": "2026-12-01T02:13:55Z", "source": "bhs-vfd-t2-4", "level": "WARN", "message": "VFD-4 motor current 117% of rated"}
+{"line_id": "INC-501-L005", "ts": "2026-12-01T02:14:07Z", "source": "bhs-vfd-t2-4", "level": "ERROR", "message": "VFD-4 trip: fault F0003 overcurrent, line 4 stopped"}
+{"line_id": "INC-501-L006", "ts": "2026-12-01T02:14:08Z", "source": "bhs-plc-t2", "level": "ERROR", "message": "Line 4 stopped, downstream merge M-12 starved"}
+{"line_id": "INC-501-L007", "ts": "2026-12-01T02:15:40Z", "source": "bhs-scada", "level": "INFO", "message": "Operator bhs-operator-night acknowledged alarm A-2291"}
+{"line_id": "INC-501-L008", "ts": "2026-12-01T02:16:12Z", "source": "bhs-plc-t2", "level": "INFO", "message": "PLC warm restart requested by operator"}
+{"line_id": "INC-501-L009", "ts": "2026-12-01T02:16:58Z", "source": "bhs-plc-t2", "level": "INFO", "message": "PLC restart complete, line 4 start command issued"}
+{"line_id": "INC-501-L010", "ts": "2026-12-01T02:17:31Z", "source": "bhs-vfd-t2-4", "level": "ERROR", "message": "VFD-4 trip: fault F0003 overcurrent 33s after start"}
+{"line_id": "INC-501-L011", "ts": "2026-12-01T02:17:32Z", "source": "bhs-plc-t2", "level": "WARN", "message": "PE-417 photo-eye still blocked (continuous since 02:12:18)"}
+{"line_id": "INC-501-L012", "ts": "2026-12-01T02:18:45Z", "source": "bhs-scada", "level": "WARN", "message": "Infeed queue depth 46 bags, threshold 30"}
+{"line_id": "INC-501-L013", "ts": "2026-12-01T02:19:20Z", "source": "bhs-scada", "level": "INFO", "message": "Manual bypass for line 4 not engaged"}
+{"line_id": "INC-501-L014", "ts": "2026-12-01T02:21:03Z", "source": "bhs-scada", "level": "WARN", "message": "Infeed queue depth 71 bags; departures TK2412, PC1184, XQ602 affected"}
+{"line_id": "INC-501-L015", "ts": "2026-12-01T02:22:10Z", "source": "bhs-plc-t2", "level": "INFO", "message": "Line 3 load 54%, capacity available for diversion"}

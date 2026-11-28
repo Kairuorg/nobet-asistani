@@ -1,0 +1,58 @@
+{
+  "steps": [
+    {
+      "tool_calls": [
+        {
+          "name": "get_incident",
+          "args": {
+            "incident_id": "INC-501"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 900,
+        "output_tokens": 80
+      }
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-501"
+          }
+        },
+        {
+          "name": "search_runbook",
+          "args": {
+            "query": "conveyor jam overcurrent"
+          }
+        }
+      ],
+      "usage": {
+        "input_tokens": 2400,
+        "output_tokens": 160
+      }
+    },
+    {
+      "final": {
+        "summary": "Line 4 is physically jammed at photo-eye PE-417. The drive trips on overcurrent each time the line starts, so the PLC restart did not help.",
+        "severity": "high",
+        "evidence": [
+          {
+            "line_id": "INC-501-L005",
+            "claim": "The drive tripped on overcurrent and line 4 stopped."
+          },
+          {
+            "line_id": "INC-501-L011",
+            "claim": "The photo-eye has been blocked continuously since 02:12."
+          }
+        ]
+      },
+      "usage": {
+        "input_tokens": 3100,
+        "output_tokens": 420
+      }
+    }
+  ]
+}

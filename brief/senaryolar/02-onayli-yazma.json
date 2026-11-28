@@ -1,0 +1,58 @@
+{
+  "steps": [
+    {
+      "tool_calls": [
+        {
+          "name": "get_incident",
+          "args": {
+            "incident_id": "INC-503"
+          }
+        },
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-503"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "add_note",
+          "args": {
+            "incident_id": "INC-503",
+            "text": "Driver 4.2.1 is incompatible with printer firmware 3.1. Rollback package 4.1.7 is available."
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "notify_oncall",
+          "args": {
+            "incident_id": "INC-503",
+            "message": "Island C cannot print bag tags since 04:10 after driver update 4.2.1. Recommend rollback to 4.1.7."
+          }
+        }
+      ]
+    },
+    {
+      "final": {
+        "summary": "Bag tag printing on island C fails because driver 4.2.1 does not support printer firmware 3.1.",
+        "severity": "medium",
+        "evidence": [
+          {
+            "line_id": "INC-503-L003",
+            "claim": "The driver rejects firmware 3.1."
+          },
+          {
+            "line_id": "INC-503-L012",
+            "claim": "A rollback package is available."
+          }
+        ]
+      }
+    }
+  ]
+}

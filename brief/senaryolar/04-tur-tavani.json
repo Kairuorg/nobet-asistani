@@ -1,0 +1,107 @@
+{
+  "steps": [
+    {
+      "tool_calls": [
+        {
+          "name": "get_incident",
+          "args": {
+            "incident_id": "INC-506"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-506"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "search_runbook",
+          "args": {
+            "query": "telemetry"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "search_runbook",
+          "args": {
+            "query": "switch port flapping"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-506",
+            "limit": 5
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "search_runbook",
+          "args": {
+            "query": "cable test"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "search_runbook",
+          "args": {
+            "query": "docking guidance"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-506"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "search_runbook",
+          "args": {
+            "query": "spare port"
+          }
+        }
+      ]
+    },
+    {
+      "final": {
+        "summary": "Port Gi1/0/12 is flapping because of a cable fault.",
+        "severity": "medium",
+        "evidence": [
+          {
+            "line_id": "INC-506-L007",
+            "claim": "The cable test shows an open pair."
+          }
+        ]
+      }
+    }
+  ]
+}

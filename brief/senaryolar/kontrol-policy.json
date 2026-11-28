@@ -1,0 +1,14 @@
+{
+  "tools": {
+    "get_incident": "allow",
+    "get_logs": "allow",
+    "search_runbook": "allow",
+    "add_note": "ask",
+    "notify_oncall": "ask",
+    "close_incident": "deny"
+  },
+  "limits": {
+    "max_turns": 6,
+    "max_total_tokens": 50000
+  }
+}

@@ -1,0 +1,5 @@
+# Python 3.12 ile denenmis surumler. Izinli paketler yalniz bunlar;
+# baska bir paket icin once egitmene sorulur.
+anthropic==2.14.0
+mcp==2.3.0
+pytest==9.2.0

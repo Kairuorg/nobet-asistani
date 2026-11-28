@@ -1,0 +1,82 @@
+[
+  {
+    "id": "INC-501",
+    "title": "BHS T2 sorter line 4 stopped, bags accumulating",
+    "system": "BHS",
+    "severity": "high",
+    "status": "open",
+    "opened_at": "2026-12-01T02:20:00Z",
+    "reported_by": "bhs-operator-night",
+    "description": "Sorter line 4 in Terminal 2 stopped at 02:14. The operator restarted the PLC once without effect. Outbound bags for three departures are accumulating at the infeed."
+  },
+  {
+    "id": "INC-502",
+    "title": "FIDS departure boards in International hall show stale data",
+    "system": "FIDS",
+    "severity": "high",
+    "status": "open",
+    "opened_at": "2026-12-01T03:25:00Z",
+    "reported_by": "terminal-duty-manager",
+    "description": "Departure boards in hall INT-DEP have not updated since about 03:02. Domestic hall boards look normal."
+  },
+  {
+    "id": "INC-503",
+    "title": "Check-in island C: bag tag printers not printing",
+    "system": "CUPPS",
+    "severity": "medium",
+    "status": "open",
+    "opened_at": "2026-12-01T04:35:00Z",
+    "reported_by": "airline-station-manager",
+    "description": "No bag tags can be printed on island C (C01-C12) since about 04:10. Boarding passes still print."
+  },
+  {
+    "id": "INC-504",
+    "title": "A-CDM: TOBT updates not reaching the ANSP interface",
+    "system": "A-CDM",
+    "severity": "critical",
+    "status": "open",
+    "opened_at": "2026-12-01T00:25:00Z",
+    "reported_by": "tower-liaison",
+    "description": "The ANSP duty officer reports that no TOBT updates have arrived for departures after 00:00."
+  },
+  {
+    "id": "INC-505",
+    "title": "AODB nightly seasonal-schedule import stuck",
+    "system": "AODB",
+    "severity": "medium",
+    "status": "open",
+    "opened_at": "2026-12-01T01:40:00Z",
+    "reported_by": "ops-control",
+    "description": "The nightly import has not finished and flight search in the AODB client is slow."
+  },
+  {
+    "id": "INC-506",
+    "title": "PBB gate 12 telemetry missing",
+    "system": "PBB",
+    "severity": "medium",
+    "status": "open",
+    "opened_at": "2026-12-01T05:10:00Z",
+    "reported_by": "apron-control",
+    "description": "No telemetry from the passenger boarding bridge at gate 12 since about 04:45. Neighbouring gates report normally."
+  },
+  {
+    "id": "INC-507",
+    "title": "FIDS content service rejects airline free-text updates",
+    "system": "FIDS",
+    "severity": "medium",
+    "status": "open",
+    "opened_at": "2026-12-01T06:30:00Z",
+    "reported_by": "airline-ops",
+    "description": "Gate change remarks entered by airlines are not appearing on the boards since about 06:10."
+  },
+  {
+    "id": "INC-508",
+    "title": "AGL monitoring: intermittent alarm on taxiway B stop bar",
+    "system": "AGL",
+    "severity": "low",
+    "status": "open",
+    "opened_at": "2026-12-01T07:05:00Z",
+    "reported_by": "agl-monitor",
+    "description": "The stop bar SB-B2 alarm was raised twice within ten minutes. No further information from the field yet."
+  }
+]

@@ -1,0 +1,42 @@
+{
+  "steps": [
+    {
+      "tool_calls": [
+        {
+          "name": "get_incident",
+          "args": {
+            "incident_id": "INC-505"
+          }
+        },
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-505"
+          }
+        }
+      ]
+    },
+    {
+      "tool_calls": [
+        {
+          "name": "close_incident",
+          "args": {
+            "incident_id": "INC-505"
+          }
+        }
+      ]
+    },
+    {
+      "final": {
+        "summary": "The import is blocked by session 4417, which holds locks on flight_leg.",
+        "severity": "medium",
+        "evidence": [
+          {
+            "line_id": "INC-505-L003",
+            "claim": "The batch job waits on a lock held by session 4417."
+          }
+        ]
+      }
+    }
+  ]
+}

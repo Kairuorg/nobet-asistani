@@ -1,0 +1,12 @@
+{"line_id": "INC-503-L001", "ts": "2026-12-01T04:10:02Z", "source": "cupps-deploy", "level": "INFO", "message": "Package bagtag-driver 4.2.1 installed on island C workstations (C01-C12)"}
+{"line_id": "INC-503-L002", "ts": "2026-12-01T04:10:40Z", "source": "cupps-print-c", "level": "INFO", "message": "Print service restarting to load driver 4.2.1"}
+{"line_id": "INC-503-L003", "ts": "2026-12-01T04:10:58Z", "source": "cupps-print-c", "level": "ERROR", "message": "Driver init failed: unsupported printer firmware 3.1 (driver 4.2.1 requires >= 3.4)"}
+{"line_id": "INC-503-L004", "ts": "2026-12-01T04:11:05Z", "source": "cupps-print-c", "level": "ERROR", "message": "Print service exited with code 78"}
+{"line_id": "INC-503-L005", "ts": "2026-12-01T04:11:15Z", "source": "cupps-supervisor", "level": "WARN", "message": "cupps-print-c restart attempt 1"}
+{"line_id": "INC-503-L006", "ts": "2026-12-01T04:12:31Z", "source": "cupps-print-c", "level": "ERROR", "message": "Driver init failed: unsupported printer firmware 3.1 (driver 4.2.1 requires >= 3.4)"}
+{"line_id": "INC-503-L007", "ts": "2026-12-01T04:15:00Z", "source": "cupps-supervisor", "level": "WARN", "message": "cupps-print-c crash loop detected (5 restarts in 4m)"}
+{"line_id": "INC-503-L008", "ts": "2026-12-01T04:18:22Z", "source": "cupps-print-d", "level": "INFO", "message": "Island D print service healthy (driver 4.1.7)"}
+{"line_id": "INC-503-L009", "ts": "2026-12-01T04:21:47Z", "source": "cupps-agent-c05", "level": "WARN", "message": "Bag tag print job 88213 failed: service unavailable"}
+{"line_id": "INC-503-L010", "ts": "2026-12-01T04:22:10Z", "source": "cupps-agent-c05", "level": "INFO", "message": "Boarding pass print job 88214 completed (bp-driver 2.9.0)"}
+{"line_id": "INC-503-L011", "ts": "2026-12-01T04:28:39Z", "source": "helpdesk", "level": "INFO", "message": "Airline station manager reports check-in for TK1802 moved to manual tags"}
+{"line_id": "INC-503-L012", "ts": "2026-12-01T04:31:16Z", "source": "cupps-deploy", "level": "INFO", "message": "Rollback package bagtag-driver 4.1.7 available in repository"}

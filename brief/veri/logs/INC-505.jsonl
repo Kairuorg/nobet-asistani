@@ -1,0 +1,12 @@
+{"line_id": "INC-505-L001", "ts": "2026-12-01T00:47:12Z", "source": "aodb-db", "level": "INFO", "message": "Session 4417 (app=report-export, user=bi_reports) started transaction"}
+{"line_id": "INC-505-L002", "ts": "2026-12-01T01:00:00Z", "source": "aodb-batch", "level": "INFO", "message": "Job seasonal-schedule-import started (run 2026-12-01)"}
+{"line_id": "INC-505-L003", "ts": "2026-12-01T01:00:41Z", "source": "aodb-batch", "level": "WARN", "message": "Lock wait on table flight_leg, blocker session 4417"}
+{"line_id": "INC-505-L004", "ts": "2026-12-01T01:05:41Z", "source": "aodb-batch", "level": "ERROR", "message": "Lock wait timeout after 300s, statement rolled back, retry 1/6"}
+{"line_id": "INC-505-L005", "ts": "2026-12-01T01:11:02Z", "source": "aodb-db", "level": "WARN", "message": "Session 4417 idle in transaction for 23m, holding 3 row-exclusive locks on flight_leg"}
+{"line_id": "INC-505-L006", "ts": "2026-12-01T01:16:20Z", "source": "aodb-batch", "level": "ERROR", "message": "Lock wait timeout after 300s, retry 3/6"}
+{"line_id": "INC-505-L007", "ts": "2026-12-01T01:21:55Z", "source": "aodb-pool", "level": "WARN", "message": "Connection pool aodb-api 46/50 in use"}
+{"line_id": "INC-505-L008", "ts": "2026-12-01T01:27:13Z", "source": "aodb-pool", "level": "ERROR", "message": "Connection pool aodb-api exhausted 50/50, 12 requests waiting"}
+{"line_id": "INC-505-L009", "ts": "2026-12-01T01:30:48Z", "source": "aodb-api", "level": "WARN", "message": "p95 latency 4.8s (baseline 0.3s)"}
+{"line_id": "INC-505-L010", "ts": "2026-12-01T01:33:09Z", "source": "aodb-batch", "level": "ERROR", "message": "Lock wait timeout after 300s, retry 6/6, job paused"}
+{"line_id": "INC-505-L011", "ts": "2026-12-01T01:36:27Z", "source": "aodb-db", "level": "INFO", "message": "Session 4417 last statement: SELECT ... FROM flight_leg FOR UPDATE (report-export v2.3)"}
+{"line_id": "INC-505-L012", "ts": "2026-12-01T01:38:50Z", "source": "helpdesk", "level": "INFO", "message": "Ops control reports slow flight search in the AODB client"}

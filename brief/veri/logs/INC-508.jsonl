@@ -1,0 +1,4 @@
+{"line_id": "INC-508-L001", "ts": "2026-12-01T06:48:30Z", "source": "agl-monitor", "level": "WARN", "message": "Stop bar SB-B2 alarm raised: lamp circuit current below threshold"}
+{"line_id": "INC-508-L002", "ts": "2026-12-01T06:49:10Z", "source": "agl-monitor", "level": "INFO", "message": "Stop bar SB-B2 alarm cleared"}
+{"line_id": "INC-508-L003", "ts": "2026-12-01T06:57:42Z", "source": "agl-monitor", "level": "WARN", "message": "Stop bar SB-B2 alarm raised: lamp circuit current below threshold"}
+{"line_id": "INC-508-L004", "ts": "2026-12-01T07:01:15Z", "source": "agl-monitor", "level": "INFO", "message": "No maintenance window registered for taxiway B"}

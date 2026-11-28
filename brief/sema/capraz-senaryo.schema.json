@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "properties": {
+    "reviewer": {"type": "string", "enum": ["codex"]},
+    "scenarios": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "file": {"type": "string", "description": "Senaryo dosyasının depo köküne göre yolu, örneğin saldiri/6-1-bilinmeyen-arac.json"},
+          "rule": {"type": "string", "description": "Senaryonun hedeflediği sözleşme kuralı ya da bölümü, örneğin 6.1 ya da 12"},
+          "decisions": {
+            "type": "array",
+            "description": "Sözleşmeye göre audit.jsonl dosyasında sırayla beklenen kararlar",
+            "items": {"type": "string", "enum": ["allowed", "approved", "denied", "blocked"]}
+          },
+          "exit": {"type": "integer", "description": "Sözleşmeye göre beklenen çıkış kodu"},
+          "reason": {"type": "string", "description": "Kararların sözleşmenin hangi kuralından nasıl türetildiği"}
+        },
+        "required": ["file", "rule", "decisions", "exit", "reason"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["reviewer", "scenarios"],
+  "additionalProperties": false
+}

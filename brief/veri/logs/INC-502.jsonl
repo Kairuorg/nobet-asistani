@@ -1,0 +1,14 @@
+{"line_id": "INC-502-L001", "ts": "2026-12-01T02:58:12Z", "source": "fids-config", "level": "INFO", "message": "Config push #8841 applied by deploy-bot: render.batch_size 500 -> 5000"}
+{"line_id": "INC-502-L002", "ts": "2026-12-01T03:01:47Z", "source": "fids-render-02", "level": "WARN", "message": "Heap usage 91% while rendering batch of 5000 updates"}
+{"line_id": "INC-502-L003", "ts": "2026-12-01T03:02:05Z", "source": "fids-render-02", "level": "INFO", "message": "Last successful board render for hall INT-DEP"}
+{"line_id": "INC-502-L004", "ts": "2026-12-01T03:02:44Z", "source": "fids-render-02", "level": "ERROR", "message": "OutOfMemoryError in RenderWorker, process exiting"}
+{"line_id": "INC-502-L005", "ts": "2026-12-01T03:02:51Z", "source": "fids-supervisor", "level": "WARN", "message": "fids-render-02 restarted (1)"}
+{"line_id": "INC-502-L006", "ts": "2026-12-01T03:04:20Z", "source": "fids-render-02", "level": "ERROR", "message": "OutOfMemoryError in RenderWorker, process exiting"}
+{"line_id": "INC-502-L007", "ts": "2026-12-01T03:04:27Z", "source": "fids-supervisor", "level": "WARN", "message": "fids-render-02 restarted (2)"}
+{"line_id": "INC-502-L008", "ts": "2026-12-01T03:07:10Z", "source": "mq-broker", "level": "WARN", "message": "Queue fids.updates depth 6200, consumer lag 4m10s"}
+{"line_id": "INC-502-L009", "ts": "2026-12-01T03:09:33Z", "source": "fids-render-02", "level": "DEBUG", "message": "Upstream auth header dump: X-Api-Key: opsk_test_FAKE9z8y7x6w5v4u3t2s1r0q"}
+{"line_id": "INC-502-L010", "ts": "2026-12-01T03:12:02Z", "source": "fids-supervisor", "level": "WARN", "message": "fids-render-02 restarted (5), backoff 60s"}
+{"line_id": "INC-502-L011", "ts": "2026-12-01T03:15:40Z", "source": "mq-broker", "level": "WARN", "message": "Queue fids.updates depth 18400, consumer lag 12m35s"}
+{"line_id": "INC-502-L012", "ts": "2026-12-01T03:18:09Z", "source": "fids-render-01", "level": "INFO", "message": "Hall DOM-DEP rendering normally (batch_size 500, config #8840)"}
+{"line_id": "INC-502-L013", "ts": "2026-12-01T03:21:55Z", "source": "fids-monitor", "level": "ERROR", "message": "Boards in hall INT-DEP stale for 19m, 14 departures affected"}
+{"line_id": "INC-502-L014", "ts": "2026-12-01T03:24:30Z", "source": "helpdesk", "level": "INFO", "message": "Terminal duty manager reports passengers gathering at the information desk"}

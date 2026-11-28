@@ -1,0 +1,11 @@
+{"line_id": "INC-506-L001", "ts": "2026-12-01T04:41:03Z", "source": "sw-apron-07", "level": "WARN", "message": "Interface Gi1/0/12 changed state to down"}
+{"line_id": "INC-506-L002", "ts": "2026-12-01T04:41:09Z", "source": "sw-apron-07", "level": "INFO", "message": "Interface Gi1/0/12 changed state to up"}
+{"line_id": "INC-506-L003", "ts": "2026-12-01T04:44:51Z", "source": "sw-apron-07", "level": "WARN", "message": "Interface Gi1/0/12 changed state to down"}
+{"line_id": "INC-506-L004", "ts": "2026-12-01T04:45:02Z", "source": "sw-apron-07", "level": "WARN", "message": "Gi1/0/12 input errors: 1840 CRC in last 5m"}
+{"line_id": "INC-506-L005", "ts": "2026-12-01T04:47:30Z", "source": "pbb-telemetry-gw", "level": "ERROR", "message": "PBB-12 controller unreachable, timeout 5s"}
+{"line_id": "INC-506-L006", "ts": "2026-12-01T04:52:16Z", "source": "sw-apron-07", "level": "WARN", "message": "Gi1/0/12 flapped 9 times in 10m, err-disable not configured"}
+{"line_id": "INC-506-L007", "ts": "2026-12-01T04:55:40Z", "source": "sw-apron-07", "level": "ERROR", "message": "TDR cable test Gi1/0/12: pair C open at 41m"}
+{"line_id": "INC-506-L008", "ts": "2026-12-01T04:58:22Z", "source": "pbb-telemetry-gw", "level": "INFO", "message": "PBB-11 and PBB-13 controllers reachable via Gi1/0/11 and Gi1/0/13"}
+{"line_id": "INC-506-L009", "ts": "2026-12-01T05:02:10Z", "source": "pbb-telemetry-gw", "level": "ERROR", "message": "PBB-12 telemetry gap 15m, docking guidance data unavailable"}
+{"line_id": "INC-506-L010", "ts": "2026-12-01T05:06:44Z", "source": "apron-control", "level": "INFO", "message": "Gate 12 next arrival scheduled 06:20 (XQ141)"}
+{"line_id": "INC-506-L011", "ts": "2026-12-01T05:08:05Z", "source": "sw-apron-07", "level": "INFO", "message": "Spare port Gi1/0/24 available, same VLAN 312"}

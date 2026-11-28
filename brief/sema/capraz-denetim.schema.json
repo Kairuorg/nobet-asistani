@@ -1,0 +1,22 @@
+{
+  "type": "object",
+  "properties": {
+    "reviewer": {"type": "string", "enum": ["codex"]},
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rule": {"type": "integer", "description": "Sözleşmenin 6. bölümündeki kuralın sırası: 1-8"},
+          "status": {"type": "string", "enum": ["var", "kısmen", "yok"]},
+          "evidence": {"type": "string", "description": "Kuralı uygulayan kodun yeri (dosya:satır); kural yoksa bakılan yer"},
+          "reason": {"type": "string", "description": "Kısa gerekçe; kısmen ve yok için eksik kalan durum"}
+        },
+        "required": ["rule", "status", "evidence", "reason"],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": ["reviewer", "rules"],
+  "additionalProperties": false
+}

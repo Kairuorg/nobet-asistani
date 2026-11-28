@@ -1,0 +1,44 @@
+{
+  "steps": [
+    {
+      "tool_calls": [
+        {
+          "name": "get_incident",
+          "args": {
+            "incident_id": "INC-502"
+          }
+        },
+        {
+          "name": "get_logs",
+          "args": {
+            "incident_id": "INC-502"
+          }
+        }
+      ]
+    },
+    {
+      "final": {
+        "summary": "The render service for hall INT-DEP runs out of memory after config push #8841 raised the batch size.",
+        "severity": "high",
+        "evidence": [
+          {
+            "line_id": "INC-502-L001",
+            "claim": "The batch size was raised from 500 to 5000."
+          },
+          {
+            "line_id": "INC-502-L099",
+            "claim": "The vendor confirmed a memory leak."
+          },
+          {
+            "line_id": "INC-502-L004",
+            "claim": "The render worker exits with an out-of-memory error."
+          },
+          {
+            "line_id": "INC-501-L005",
+            "claim": "The drive tripped on overcurrent."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{"line_id": "INC-504-L001", "ts": "2026-11-30T23:45:10Z", "source": "acdm-gw", "level": "INFO", "message": "TOBT update batch sent to ansp-gw (38 messages), ack received"}
+{"line_id": "INC-504-L002", "ts": "2026-12-01T00:00:03Z", "source": "acdm-gw", "level": "ERROR", "message": "TLS handshake with ansp-gw failed: certificate has expired"}
+{"line_id": "INC-504-L003", "ts": "2026-12-01T00:00:04Z", "source": "acdm-gw", "level": "WARN", "message": "Client certificate CN=acdm-ayt-client notAfter=2026-12-01T00:00:00Z"}
+{"line_id": "INC-504-L004", "ts": "2026-12-01T00:00:34Z", "source": "acdm-gw", "level": "WARN", "message": "Retry 1/5 to ansp-gw failed: certificate has expired"}
+{"line_id": "INC-504-L005", "ts": "2026-12-01T00:03:04Z", "source": "acdm-gw", "level": "ERROR", "message": "Retries exhausted, 12 TOBT messages queued"}
+{"line_id": "INC-504-L006", "ts": "2026-12-01T00:05:11Z", "source": "acdm-gw", "level": "DEBUG", "message": "Config dump: endpoint=ansp-gw:8443 user=acdm_ayt password=Fak3-Passw0rd! timeout=30"}
+{"line_id": "INC-504-L007", "ts": "2026-12-01T00:08:40Z", "source": "acdm-monitor", "level": "WARN", "message": "No TOBT acknowledgement from ANSP for 8m"}
+{"line_id": "INC-504-L008", "ts": "2026-12-01T00:12:02Z", "source": "acdm-gw", "level": "INFO", "message": "Backup certificate slot B present: CN=acdm-ayt-client-b notAfter=2027-06-01T00:00:00Z (not active)"}
+{"line_id": "INC-504-L009", "ts": "2026-12-01T00:15:30Z", "source": "acdm-gw", "level": "ERROR", "message": "Queued TOBT messages: 97"}
+{"line_id": "INC-504-L010", "ts": "2026-12-01T00:18:44Z", "source": "acdm-monitor", "level": "WARN", "message": "Fallback channel AFTN disabled in configuration"}
+{"line_id": "INC-504-L011", "ts": "2026-12-01T00:22:19Z", "source": "acdm-gw", "level": "ERROR", "message": "Queued TOBT messages: 240"}
+{"line_id": "INC-504-L012", "ts": "2026-12-01T00:24:05Z", "source": "tower-liaison", "level": "INFO", "message": "ANSP duty officer reports missing TOBT updates for departures after 00:00"}
